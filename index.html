@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TravelEase – Explore the world with ease. Find the best travel packages, hotels, flights, and holiday experiences all in one place.">
+  <title>TravelEase – Travel Booking &amp; Availability Platform</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================
+       1. HEADER / NAVIGATION
+  =============================== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="TravelEase Home">
+        <i class="fa-solid fa-earth-americas"></i>
+        Travel<span>Ease</span>
+      </a>
+
+      <!-- Hamburger toggle (CSS-only) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <label for="nav-toggle" class="nav-toggle-label">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+
+      <!-- Navigation Menu -->
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#availability">Availability</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Book Now CTA -->
+      <a href="#booking" class="btn btn-primary header-cta">Book Now</a>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ============================
+         2. HERO SECTION
+    =============================== -->
+    <section class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Explore the World With Ease</h1>
+        <p>Find the best travel packages, hotels, flights, and holiday experiences all in one place.</p>
+        <div class="hero-buttons">
+          <a href="#packages" class="btn btn-primary btn-lg">Explore Packages</a>
+          <a href="#booking" class="btn btn-outline btn-lg">Book Now</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================
+         3. BOOKING SEARCH SECTION
+    =============================== -->
+    <section class="booking-search" id="booking">
+      <div class="container">
+        <div class="booking-card">
+          <h2>Search &amp; Book Your Trip</h2>
+          <form class="booking-form" action="#" method="get">
+            <div class="form-group">
+              <label for="destination">Destination</label>
+              <input type="text" id="destination" name="destination" placeholder="Where do you want to go?">
+            </div>
+
+            <div class="form-group">
+              <label for="travel-date">Travel Date</label>
+              <input type="date" id="travel-date" name="travel-date">
+            </div>
+
+            <div class="form-group">
+              <label for="return-date">Return Date</label>
+              <input type="date" id="return-date" name="return-date">
+            </div>
+
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <input type="number" id="guests" name="guests" min="1" max="20" placeholder="1">
+            </div>
+
+            <div class="form-group">
+              <label for="travel-type">Travel Type</label>
+              <select id="travel-type" name="travel-type">
+                <option value="" disabled selected>Select type</option>
+                <option value="solo">Solo</option>
+                <option value="couple">Couple</option>
+                <option value="family">Family</option>
+                <option value="friends">Friends</option>
+              </select>
+            </div>
+
+            <div class="form-group form-group-btn">
+              <button type="submit" class="btn btn-primary btn-block" id="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i> Search Availability
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================
+         4. POPULAR DESTINATIONS
+    =============================== -->
+    <section class="destinations" id="destinations">
+      <div class="container">
+        <div class="section-header">
+          <h2>Popular Destinations</h2>
+          <p>Discover breathtaking places loved by millions of travellers every year.</p>
+        </div>
+
+        <div class="card-grid destinations-grid">
+          <!-- Goa -->
+          <article class="card destination-card">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600&h=400&fit=crop" alt="Beautiful beach in Goa with golden sand and clear blue water">
+            </div>
+            <div class="card-body">
+              <h3>Goa</h3>
+              <p>Sun-kissed beaches, vibrant nightlife, and Portuguese-era heritage make Goa India's favourite coastal getaway.</p>
+              <div class="card-footer">
+                <span class="price">Starting from <strong>₹7,999</strong></span>
+                <a href="#" class="btn btn-sm btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Manali -->
+          <article class="card destination-card">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600&h=400&fit=crop" alt="Snow-capped mountains and lush green valleys in Manali">
+            </div>
+            <div class="card-body">
+              <h3>Manali</h3>
+              <p>Nestled in the Himalayas, Manali offers snow-capped peaks, adventure sports, and serene river valleys.</p>
+              <div class="card-footer">
+                <span class="price">Starting from <strong>₹8,499</strong></span>
+                <a href="#" class="btn btn-sm btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kerala -->
+          <article class="card destination-card">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600&h=400&fit=crop" alt="Houseboat on serene backwaters of Kerala surrounded by palm trees">
+            </div>
+            <div class="card-body">
+              <h3>Kerala</h3>
+              <p>God's Own Country enchants with tranquil backwaters, lush tea gardens, and Ayurvedic wellness retreats.</p>
+              <div class="card-footer">
+                <span class="price">Starting from <strong>₹9,499</strong></span>
+                <a href="#" class="btn btn-sm btn-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================
+         5. TRAVEL PACKAGES
+    =============================== -->
+    <section class="packages" id="packages">
+      <div class="container">
+        <div class="section-header">
+          <h2>Travel Packages</h2>
+          <p>Choose a plan that fits your travel style and budget.</p>
+        </div>
+
+        <div class="card-grid packages-grid">
+          <!-- Basic Package -->
+          <article class="card package-card">
+            <div class="package-header">
+              <h3>Basic Package</h3>
+              <div class="package-price">₹9,999</div>
+              <span class="package-duration">per person</span>
+            </div>
+            <ul class="package-features">
+              <li><i class="fa-solid fa-check"></i> Hotel Accommodation</li>
+              <li><i class="fa-solid fa-check"></i> Breakfast Included</li>
+              <li><i class="fa-solid fa-check"></i> 3 Days / 2 Nights</li>
+              <li><i class="fa-solid fa-check"></i> City Tour</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Flight Not Included</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Dinner Not Included</li>
+            </ul>
+            <a href="#" class="btn btn-primary btn-block" id="book-basic">Book Package</a>
+          </article>
+
+          <!-- Premium Package -->
+          <article class="card package-card featured">
+            <div class="package-badge">Most Popular</div>
+            <div class="package-header">
+              <h3>Premium Package</h3>
+              <div class="package-price">₹19,999</div>
+              <span class="package-duration">per person</span>
+            </div>
+            <ul class="package-features">
+              <li><i class="fa-solid fa-check"></i> Flight Included</li>
+              <li><i class="fa-solid fa-check"></i> Luxury Hotel</li>
+              <li><i class="fa-solid fa-check"></i> Breakfast &amp; Dinner</li>
+              <li><i class="fa-solid fa-check"></i> 5 Days / 4 Nights</li>
+              <li><i class="fa-solid fa-check"></i> City &amp; Heritage Tour</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Local Guide Not Included</li>
+            </ul>
+            <a href="#" class="btn btn-primary btn-block" id="book-premium">Book Package</a>
+          </article>
+
+          <!-- Family Package -->
+          <article class="card package-card">
+            <div class="package-header">
+              <h3>Family Package</h3>
+              <div class="package-price">₹29,999</div>
+              <span class="package-duration">per person</span>
+            </div>
+            <ul class="package-features">
+              <li><i class="fa-solid fa-check"></i> Family Suite</li>
+              <li><i class="fa-solid fa-check"></i> Flight Included</li>
+              <li><i class="fa-solid fa-check"></i> All Meals Covered</li>
+              <li><i class="fa-solid fa-check"></i> 7 Days / 6 Nights</li>
+              <li><i class="fa-solid fa-check"></i> Local Guide</li>
+              <li><i class="fa-solid fa-check"></i> Adventure Activities</li>
+            </ul>
+            <a href="#" class="btn btn-primary btn-block" id="book-family">Book Package</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================
+         6. WHY CHOOSE US
+    =============================== -->
+    <section class="why-us" id="why-us">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose Us</h2>
+          <p>We go the extra mile to make your travel experience exceptional.</p>
+        </div>
+
+        <div class="card-grid features-grid">
+          <!-- Easy Booking -->
+          <article class="card feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-calendar-check"></i>
+            </div>
+            <h3>Easy Booking</h3>
+            <p>Book your entire trip in just a few clicks with our streamlined booking process.</p>
+          </article>
+
+          <!-- Best Prices -->
+          <article class="card feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-tags"></i>
+            </div>
+            <h3>Best Prices</h3>
+            <p>We guarantee the most competitive prices with exclusive deals and seasonal discounts.</p>
+          </article>
+
+          <!-- 24/7 Support -->
+          <article class="card feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <h3>24/7 Customer Support</h3>
+            <p>Our dedicated support team is available round the clock to assist you anytime.</p>
+          </article>
+
+          <!-- Verified Hotels -->
+          <article class="card feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-building-circle-check"></i>
+            </div>
+            <h3>Verified Hotels</h3>
+            <p>Every partner hotel is personally inspected and verified for quality and comfort.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================
+         7. AVAILABILITY SECTION
+    =============================== -->
+    <section class="availability" id="availability">
+      <div class="container">
+        <div class="section-header">
+          <h2>Check Availability</h2>
+          <p>See real-time seat availability for our top destinations.</p>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="availability-table">
+            <thead>
+              <tr>
+                <th>Destination</th>
+                <th>Available Seats</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Goa</td>
+                <td>20</td>
+                <td><span class="badge badge-available">Available</span></td>
+              </tr>
+              <tr>
+                <td>Manali</td>
+                <td>0</td>
+                <td><span class="badge badge-full">Full</span></td>
+              </tr>
+              <tr>
+                <td>Kerala</td>
+                <td>8</td>
+                <td><span class="badge badge-limited">Limited</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================
+         8. CUSTOMER TESTIMONIALS
+    =============================== -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>What Our Travellers Say</h2>
+          <p>Real stories from real people who explored the world with TravelEase.</p>
+        </div>
+
+        <div class="card-grid testimonials-grid">
+          <!-- Testimonial 1 -->
+          <article class="card testimonial-card">
+            <div class="testimonial-top">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" alt="Portrait photo of Rahul Sharma, a satisfied customer">
+              <div>
+                <h3>Rahul Sharma</h3>
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p>"TravelEase made our Goa trip absolutely effortless. The hotel was stunning, the itinerary was perfect, and we didn't have to worry about a single thing!"</p>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="card testimonial-card">
+            <div class="testimonial-top">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&crop=face" alt="Portrait photo of Priya Menon, a satisfied customer">
+              <div>
+                <h3>Priya Menon</h3>
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p>"Kerala's backwaters were a dream come true. The Premium Package gave us luxury at an unbelievable price. Highly recommend TravelEase!"</p>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="card testimonial-card">
+            <div class="testimonial-top">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face" alt="Portrait photo of Arjun Patel, a satisfied customer">
+              <div>
+                <h3>Arjun Patel</h3>
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <p>"Our family trip to Manali was magical! The snow, the views, and the warmth of the service — everything was just perfect. Thank you, TravelEase!"</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================
+         9. NEWSLETTER SECTION
+    =============================== -->
+    <section class="newsletter" id="newsletter">
+      <div class="container newsletter-inner">
+        <div class="newsletter-text">
+          <h2>Stay Updated</h2>
+          <p>Subscribe to our newsletter and be the first to know about exclusive travel deals, new destinations, and seasonal offers.</p>
+        </div>
+        <form class="newsletter-form" action="#" method="get">
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input type="email" id="newsletter-email" name="email" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-primary" id="subscribe-btn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================
+       10. FOOTER
+  =============================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <!-- Brand Column -->
+      <div class="footer-col footer-brand">
+        <a href="#" class="logo footer-logo" aria-label="TravelEase Home">
+          <i class="fa-solid fa-earth-americas"></i>
+          Travel<span>Ease</span>
+        </a>
+        <p>Your trusted partner for unforgettable travel experiences across India and beyond.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#availability">Availability</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="footer-col">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Cancellation Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col">
+        <h3>Contact Us</h3>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-location-dot"></i> 123 Travel Street, Mumbai, India</li>
+          <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+          <li><i class="fa-solid fa-envelope"></i> hello@travelease.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 TravelEase. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
